@@ -29,4 +29,7 @@ Concepts Used:
 <img>
 <button>
 
+live link:
+https://hooriasadiq.github.io/CodeAlpha_Image_Gallery/
+
 AUTHOR BY HOORIA SADIQ
